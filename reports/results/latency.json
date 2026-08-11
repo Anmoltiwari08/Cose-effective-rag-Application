@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-08-11T19:44:47.073Z",
+  "corpusVectorCount": 39,
+  "topK": 5,
+  "chunkSize": 500,
+  "chunkOverlap": 75,
+  "queriesTested": 80,
+  "stats": {
+    "count": 80,
+    "min": 0,
+    "max": 7,
+    "mean": 0.46,
+    "p50": 0,
+    "p95": 1
+  }
+}

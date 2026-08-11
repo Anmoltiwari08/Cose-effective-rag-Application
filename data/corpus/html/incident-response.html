@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AcmeCorp Security Incident Response Plan</title>
+</head>
+<body>
+  <header>
+    <h1>AcmeCorp Security Incident Response Plan</h1>
+    <p>Standard Operating Procedure for identifying, containing, and remediating security incidents.</p>
+  </header>
+
+  <main>
+    <section id="incident-classification">
+      <h2>1. Incident Severity Classification</h2>
+      <p>Incidents are classified into three severity levels:</p>
+      <ul>
+        <li><strong>SEV-1 (Critical):</strong> Active data breach, compromise of customer PII, or total service outage affecting >50% of users. SLA response time: 15 minutes.</li>
+        <li><strong>SEV-2 (High):</strong> Partial service degradation, non-critical vulnerability exploitation, or single-system compromise. SLA response time: 1 hour.</li>
+        <li><strong>SEV-3 (Low):</strong> Minor security flaw, phishing attempt without credential compromise, or policy violation. SLA response time: 24 hours.</li>
+      </ul>
+    </section>
+
+    <section id="incident-commander">
+      <h2>2. Incident Commander Responsibilities</h2>
+      <p>The designated On-Call Security Lead assumes the role of Incident Commander (IC). The IC leads response efforts, establishes a dedicated incident Slack channel (#inc-YYYYMMDD-topic), and designates a Communications Lead to update internal executives every 30 minutes during SEV-1 incidents.</p>
+    </section>
+
+    <section id="containment-forensics">
+      <h2>3. Containment and Forensic Analysis</h2>
+      <p>Compromised credentials must be revoked immediately, affected servers isolated from the network, and memory snapshots taken prior to instance termination. Forensics data including audit logs and network flows must be archived in an immutable AWS S3 bucket with Object Lock enabled for at least 365 days.</p>
+    </section>
+  </main>
+</body>
+</html>

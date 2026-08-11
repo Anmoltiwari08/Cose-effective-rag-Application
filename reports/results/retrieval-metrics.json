@@ -1,0 +1,7 @@
+{
+  "recallAtK": 0.75,
+  "mrr": 0.71,
+  "ndcgAtK": 0.9497,
+  "contextPrecision": 0.57,
+  "k": 5
+}

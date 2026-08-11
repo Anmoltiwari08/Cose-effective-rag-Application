@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is the paid annual vacation leave policy for employees with 3 years of service?",
+    "category": "direct_factual",
+    "metadataFilter": { "category": "hr" }
+  },
+  {
+    "id": "Q02",
+    "question": "How many weeks of paid parental leave does AcmeCorp offer to primary caregivers?",
+    "category": "direct_factual",
+    "metadataFilter": { "category": "hr" }
+  },
+  {
+    "id": "Q03",
+    "question": "What are the mandatory password complexity requirements at AcmeCorp?",
+    "category": "direct_factual",
+    "metadataFilter": { "category": "security" }
+  },
+  {
+    "id": "Q04",
+    "question": "What is the annual 401(k) company match policy managed via Fidelity?",
+    "category": "direct_factual",
+    "metadataFilter": { "category": "benefits" }
+  },
+  {
+    "id": "Q05",
+    "question": "What is the monthly stipend provided to remote employees for internet expenses?",
+    "category": "direct_factual",
+    "metadataFilter": { "category": "product" }
+  },
+  {
+    "id": "Q06",
+    "question": "How can an employee anonymously report financial impropriety or ethical violations?",
+    "category": "paraphrased",
+    "metadataFilter": { "category": "hr" }
+  },
+  {
+    "id": "Q07",
+    "question": "What are the core hours during which remote team members must be reachable on Slack?",
+    "category": "paraphrased",
+    "metadataFilter": { "category": "product" }
+  },
+  {
+    "id": "Q08",
+    "question": "What is the SLA response time for a SEV-1 security incident?",
+    "category": "specific_section",
+    "metadataFilter": { "category": "security" }
+  },
+  {
+    "id": "Q09",
+    "question": "What code review standards must pull requests meet before merging into main?",
+    "category": "specific_section",
+    "metadataFilter": { "category": "engineering" }
+  },
+  {
+    "id": "Q10",
+    "question": "What mental health support sessions are available through Modern Health?",
+    "category": "specific_section",
+    "metadataFilter": { "category": "benefits" }
+  },
+  {
+    "id": "Q11",
+    "question": "What is the procedure for working remotely from an international location?",
+    "category": "metadata_filter",
+    "metadataFilter": { "category": "product" }
+  },
+  {
+    "id": "Q12",
+    "question": "What compensation is provided for engineers on the rotating on-call roster?",
+    "category": "metadata_filter",
+    "metadataFilter": { "category": "engineering" }
+  },
+  {
+    "id": "Q13",
+    "question": "Which corporate password manager tools are mandatory for storing credentials?",
+    "category": "metadata_filter",
+    "metadataFilter": { "category": "security" }
+  },
+  {
+    "id": "Q14",
+    "question": "What is the annual learning and development budget allocated per employee?",
+    "category": "multi_chunk",
+    "metadataFilter": { "category": "hr" }
+  },
+  {
+    "id": "Q15",
+    "question": "What health insurance premiums are paid by AcmeCorp for employees and dependents?",
+    "category": "multi_chunk",
+    "metadataFilter": { "category": "benefits" }
+  },
+  {
+    "id": "Q16",
+    "question": "What is AcmeCorp's company policy regarding pet adoption leave and pet insurance subsidies?",
+    "category": "negative_no_context",
+    "metadataFilter": null
+  },
+  {
+    "id": "Q17",
+    "question": "What is the tuition reimbursement protocol for pursuing an executive MBA degree?",
+    "category": "negative_no_context",
+    "metadataFilter": null
+  },
+  {
+    "id": "Q18",
+    "question": "How many consecutive sick leave days trigger a doctor note requirement, and what carryover is allowed for vacation?",
+    "category": "boundary_multi_topic",
+    "metadataFilter": { "category": "hr" }
+  },
+  {
+    "id": "Q19",
+    "question": "How long must forensic audit logs be archived in AWS S3 with Object Lock?",
+    "category": "boundary_specific",
+    "metadataFilter": { "category": "security" }
+  },
+  {
+    "id": "Q20",
+    "question": "What feature flag service is used for zero-downtime progressive deployments?",
+    "category": "boundary_specific",
+    "metadataFilter": { "category": "engineering" }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "questionId": "Q01",
+    "expectedDocument": "leave-policy.pdf",
+    "expectedSection": "1. Annual Vacation Leave",
+    "expectedAnswer": "Employees with 2 to 5 years of service accrue 20 business days of paid annual vacation leave per year (accrued at 1.66 days per month).",
+    "keywords": ["20 business days", "vacation", "annual", "leave-policy.pdf"]
+  },
+  {
+    "questionId": "Q02",
+    "expectedDocument": "leave-policy.pdf",
+    "expectedSection": "3. Parental Leave and Family Support",
+    "expectedAnswer": "AcmeCorp provides 16 weeks of 100% paid parental leave for all eligible parents.",
+    "keywords": ["16 weeks", "paid parental leave", "caregivers"]
+  },
+  {
+    "questionId": "Q03",
+    "expectedDocument": "security-policy.pdf",
+    "expectedSection": "1. Password Complexity and Authentication",
+    "expectedAnswer": "Passwords must have a minimum length of 16 characters, include uppercase, lowercase, numbers, special symbols, be rotated every 90 days, and require MFA.",
+    "keywords": ["16 characters", "rotated every 90 days", "MFA"]
+  },
+  {
+    "questionId": "Q04",
+    "expectedDocument": "benefits-guide.pdf",
+    "expectedSection": "2. Retirement Savings Plan (401k)",
+    "expectedAnswer": "AcmeCorp matches 100% of employee contributions up to 4% of base salary, plus 50% on the next 2%.",
+    "keywords": ["401(k)", "match 100%", "up to 4%", "Fidelity"]
+  },
+  {
+    "questionId": "Q05",
+    "expectedDocument": "remote-work-policy.md",
+    "expectedSection": "3. Equipment and Home Office Stipend",
+    "expectedAnswer": "An ongoing monthly internet reimbursement of $75 is provided automatically via payroll.",
+    "keywords": ["$75", "internet", "monthly", "reimbursement"]
+  },
+  {
+    "questionId": "Q06",
+    "expectedDocument": "employee-handbook.html",
+    "expectedSection": "4. Whistleblower Protection and Ethics Hotline",
+    "expectedAnswer": "Reports can be submitted anonymously through the third-party EthicsLine portal or by calling 1-800-555-ETHICS.",
+    "keywords": ["EthicsLine", "1-800-555-ETHICS", "Whistleblower"]
+  },
+  {
+    "questionId": "Q07",
+    "expectedDocument": "remote-work-policy.md",
+    "expectedSection": "2. Core Working Hours and Availability",
+    "expectedAnswer": "Core working hours are 10:00 AM to 4:00 PM EST.",
+    "keywords": ["10:00 AM to 4:00 PM EST", "core working hours", "Slack"]
+  },
+  {
+    "questionId": "Q08",
+    "expectedDocument": "incident-response.html",
+    "expectedSection": "1. Incident Severity Classification",
+    "expectedAnswer": "SLA response time for SEV-1 incidents is 15 minutes.",
+    "keywords": ["SEV-1", "15 minutes", "SLA"]
+  },
+  {
+    "questionId": "Q09",
+    "expectedDocument": "engineering-handbook.md",
+    "expectedSection": "1. Code Review and Architectural Principles",
+    "expectedAnswer": "Every PR requires at least one approval from a senior staff engineer before merging and small PRs under 400 lines of code.",
+    "keywords": ["PR", "approval", "senior staff engineer", "400 lines"]
+  },
+  {
+    "questionId": "Q10",
+    "expectedDocument": "benefits-guide.pdf",
+    "expectedSection": "3. Wellness and Mental Health Benefits",
+    "expectedAnswer": "Modern Health provides 10 free therapy sessions and 10 coaching sessions per calendar year.",
+    "keywords": ["Modern Health", "10 free therapy", "10 coaching"]
+  },
+  {
+    "questionId": "Q11",
+    "expectedDocument": "remote-work-policy.md",
+    "expectedSection": "5. Travel and Working Remotely Outside Primary Residence",
+    "expectedAnswer": "International remote work requires prior approval from Human Resources and Legal at least 30 days in advance.",
+    "keywords": ["international remote work", "Human Resources and Legal", "30 days"]
+  },
+  {
+    "questionId": "Q12",
+    "expectedDocument": "engineering-handbook.md",
+    "expectedSection": "3. Incident Management and On-Call Rotations",
+    "expectedAnswer": "On-call engineers are compensated with a flat weekly stipend of $300 plus 1.5x hourly pay for off-hours incident response.",
+    "keywords": ["$300", "on-call", "1.5x hourly pay"]
+  },
+  {
+    "questionId": "Q13",
+    "expectedDocument": "security-policy.pdf",
+    "expectedSection": "1. Password Complexity and Authentication",
+    "expectedAnswer": "Use of 1Password or Bitwarden corporate password managers is mandatory.",
+    "keywords": ["1Password", "Bitwarden"]
+  },
+  {
+    "questionId": "Q14",
+    "expectedDocument": "employee-handbook.html",
+    "expectedSection": "3. Performance Reviews and Professional Development",
+    "expectedAnswer": "AcmeCorp provides an annual learning and development budget of $1,500 per employee.",
+    "keywords": ["$1,500", "learning and development", "budget"]
+  },
+  {
+    "questionId": "Q15",
+    "expectedDocument": "benefits-guide.pdf",
+    "expectedSection": "1. Health, Dental, and Vision Insurance",
+    "expectedAnswer": "AcmeCorp pays 100% of insurance premiums for full-time employees and 80% for eligible dependents.",
+    "keywords": ["100%", "80%", "dependents"]
+  },
+  {
+    "questionId": "Q16",
+    "expectedDocument": null,
+    "expectedSection": null,
+    "expectedAnswer": "I don't have enough relevant information in the provided documents to answer this question.",
+    "keywords": ["no relevant information"]
+  },
+  {
+    "questionId": "Q17",
+    "expectedDocument": null,
+    "expectedSection": null,
+    "expectedAnswer": "I don't have enough relevant information in the provided documents to answer this question.",
+    "keywords": ["no relevant information"]
+  },
+  {
+    "questionId": "Q18",
+    "expectedDocument": "leave-policy.pdf",
+    "expectedSection": "2. Sick Leave and Personal Health",
+    "expectedAnswer": "Absences exceeding 3 consecutive days require a medical note. Vacation carryover is capped at 5 unused days.",
+    "keywords": ["3 consecutive days", "5 unused vacation days"]
+  },
+  {
+    "questionId": "Q19",
+    "expectedDocument": "incident-response.html",
+    "expectedSection": "3. Containment and Forensic Analysis",
+    "expectedAnswer": "Forensics audit logs must be archived in an immutable AWS S3 bucket with Object Lock enabled for at least 365 days.",
+    "keywords": ["AWS S3", "Object Lock", "365 days"]
+  },
+  {
+    "questionId": "Q20",
+    "expectedDocument": "engineering-handbook.md",
+    "expectedSection": "5. Deployment and Feature Flags",
+    "expectedAnswer": "All new product features are guarded by launch feature flags configured via LaunchDarkly.",
+    "keywords": ["LaunchDarkly", "feature flags"]
+  }
+]

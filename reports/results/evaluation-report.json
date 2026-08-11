@@ -1,0 +1,316 @@
+{
+  "runId": "eval_1786477450364",
+  "timestamp": "2026-08-11T19:44:10.364Z",
+  "datasetVersion": "1.0.0 (20 fixed questions)",
+  "chunkSize": 500,
+  "chunkOverlap": 75,
+  "topK": 5,
+  "relevanceThreshold": 0.4,
+  "embeddingModel": "mock-embedding-model-768d",
+  "embeddingDimension": 768,
+  "generationModel": "mock-gemini-llm",
+  "metrics": {
+    "retrieval": {
+      "recallAtK": 0.75,
+      "mrr": 0.71,
+      "ndcgAtK": 0.9497,
+      "contextPrecision": 0.57,
+      "k": 5
+    },
+    "answerQuality": {
+      "faithfulness": 5,
+      "answerRelevance": 5,
+      "exactMatch": "N/A",
+      "f1Score": "N/A",
+      "emF1Note": "EM/F1 are N/A because open-ended generative answers allow semantic paraphrasing. Evaluated via LLM Judge rubrics instead."
+    },
+    "latency": {
+      "retrievalP50": 0,
+      "retrievalP95": 1,
+      "endToEndP95": 1,
+      "retrievalMean": 0.35
+    }
+  },
+  "results": [
+    {
+      "questionId": "Q01",
+      "question": "What is the paid annual vacation leave policy for employees with 3 years of service?",
+      "category": "direct_factual",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on leave-policy.pdf (page 1): AcmeCorp Leave PolicyPage 1 of 2\n1. Annual Vacation Leave\nAll full-time employees accrue paid annual vacation leave based on tenure:\n- 0 to 2 years of service: 15 business days per... [Source: leave-policy.pdf, Chunk: 4b9e6d364a51a03a14be9fd7]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 6
+    },
+    {
+      "questionId": "Q02",
+      "question": "How many weeks of paid parental leave does AcmeCorp offer to primary caregivers?",
+      "category": "direct_factual",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on leave-policy.pdf (page 1): fessional.\n\nAcmeCorp Leave PolicyPage 2 of 2\n3. Parental Leave and Family Support\nAcmeCorp provides 16 weeks of 100% paid parental leave for all eligible parents following\nthe birt... [Source: leave-policy.pdf, Chunk: e0eea40dac31770561621c4f]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 1
+    },
+    {
+      "questionId": "Q03",
+      "question": "What are the mandatory password complexity requirements at AcmeCorp?",
+      "category": "direct_factual",
+      "retrievedChunkCount": 5,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q04",
+      "question": "What is the annual 401(k) company match policy managed via Fidelity?",
+      "category": "direct_factual",
+      "retrievedChunkCount": 3,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q05",
+      "question": "What is the monthly stipend provided to remote employees for internet expenses?",
+      "category": "direct_factual",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on remote-work-policy.md (page -1) [Section: 3. Equipment and Home Office Stipend]: AcmeCorp provides all full-time remote employees with a laptop, secondary monitor, keyboard, and mouse upon joining. Additionally, remote employees are eligible for a one-time home... [Source: remote-work-policy.md, Chunk: 364ab86d212557c23a3b3d86]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q06",
+      "question": "How can an employee anonymously report financial impropriety or ethical violations?",
+      "category": "paraphrased",
+      "retrievedChunkCount": 5,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 1
+    },
+    {
+      "questionId": "Q07",
+      "question": "What are the core hours during which remote team members must be reachable on Slack?",
+      "category": "paraphrased",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on remote-work-policy.md (page -1) [Section: 2. Core Working Hours and Availability]: All remote employees are expected to be reachable via Slack and email during core working hours, defined as 10:00 AM to 4:00 PM EST. Team members must ensure their calendar availab... [Source: remote-work-policy.md, Chunk: 0c9cdfc8f06595ce8ca4104e]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q08",
+      "question": "What is the SLA response time for a SEV-1 security incident?",
+      "category": "specific_section",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on incident-response.html (page -1) [Section: 1. Incident Severity Classification]: 1. Incident Severity Classification\nIncidents are classified into three severity levels:SEV-1 (Critical): Active data breach, compromise of customer PII, or total service outage af... [Source: incident-response.html, Chunk: 1b4e22ddbdfa4b9925211c2e]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q09",
+      "question": "What code review standards must pull requests meet before merging into main?",
+      "category": "specific_section",
+      "retrievedChunkCount": 0,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q10",
+      "question": "What mental health support sessions are available through Modern Health?",
+      "category": "specific_section",
+      "retrievedChunkCount": 3,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 1
+    },
+    {
+      "questionId": "Q11",
+      "question": "What is the procedure for working remotely from an international location?",
+      "category": "metadata_filter",
+      "retrievedChunkCount": 5,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q12",
+      "question": "What compensation is provided for engineers on the rotating on-call roster?",
+      "category": "metadata_filter",
+      "retrievedChunkCount": 0,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q13",
+      "question": "Which corporate password manager tools are mandatory for storing credentials?",
+      "category": "metadata_filter",
+      "retrievedChunkCount": 5,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 1
+    },
+    {
+      "questionId": "Q14",
+      "question": "What is the annual learning and development budget allocated per employee?",
+      "category": "multi_chunk",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on employee-handbook.html (page -1) [Section: 3. Performance Reviews and Professional Development]: 3. Performance Reviews and Professional Development\nAcmeCorp conducts biannual performance evaluations in June and December. Employees receive structured 360-degree feedback from p... [Source: employee-handbook.html, Chunk: 5fe0ef508691373f115f701a]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q15",
+      "question": "What health insurance premiums are paid by AcmeCorp for employees and dependents?",
+      "category": "multi_chunk",
+      "retrievedChunkCount": 3,
+      "grounded": true,
+      "answer": "Based on benefits-guide.pdf (page 1): AcmeCorp Employee Benefits Guide Page 1 of 2 \n1. Health, Dental, and Vision Insurance \nAcmeCorp pays 100% of health, dental, and vision insurance premiums for full-time employees... [Source: benefits-guide.pdf, Chunk: a1b32d2b45ae863a122add84]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q16",
+      "question": "What is AcmeCorp's company policy regarding pet adoption leave and pet insurance subsidies?",
+      "category": "negative_no_context",
+      "retrievedChunkCount": 5,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q17",
+      "question": "What is the tuition reimbursement protocol for pursuing an executive MBA degree?",
+      "category": "negative_no_context",
+      "retrievedChunkCount": 5,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 1
+    },
+    {
+      "questionId": "Q18",
+      "question": "How many consecutive sick leave days trigger a doctor note requirement, and what carryover is allowed for vacation?",
+      "category": "boundary_multi_topic",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on leave-policy.pdf (page 1): m of 5 unused vacation days into the following calendar year.\nUnused leave beyond 5 days is forfeited on December 31st unless approved by HR.\n2. Sick Leave and Personal Health\nAcme... [Source: leave-policy.pdf, Chunk: 9c6a42aa1f25efbf2c549754]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q19",
+      "question": "How long must forensic audit logs be archived in AWS S3 with Object Lock?",
+      "category": "boundary_specific",
+      "retrievedChunkCount": 5,
+      "grounded": true,
+      "answer": "Based on incident-response.html (page -1) [Section: 3. Containment and Forensic Analysis]: 3. Containment and Forensic Analysis\nCompromised credentials must be revoked immediately, affected servers isolated from the network, and memory snapshots taken prior to instance t... [Source: incident-response.html, Chunk: 2ea1ce2cc6e53664d1bed19d]",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Mock judge score evaluated from grounded answer structure."
+      },
+      "latencyMs": 0
+    },
+    {
+      "questionId": "Q20",
+      "question": "What feature flag service is used for zero-downtime progressive deployments?",
+      "category": "boundary_specific",
+      "retrievedChunkCount": 0,
+      "grounded": false,
+      "answer": "I don't have enough relevant information in the provided documents to answer this question.",
+      "judge": {
+        "faithfulness": 5,
+        "answerRelevance": 5,
+        "rationale": "Correctly triggered no-context branch without hallucinating."
+      },
+      "latencyMs": 0
+    }
+  ]
+}

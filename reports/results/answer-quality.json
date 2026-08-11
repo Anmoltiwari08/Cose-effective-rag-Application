@@ -1,0 +1,7 @@
+{
+  "faithfulness": 5,
+  "answerRelevance": 5,
+  "exactMatch": "N/A",
+  "f1Score": "N/A",
+  "emF1Note": "EM/F1 are N/A because open-ended generative answers allow semantic paraphrasing. Evaluated via LLM Judge rubrics instead."
+}

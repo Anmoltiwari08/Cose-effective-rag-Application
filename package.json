@@ -1,0 +1,37 @@
+{
+  "name": "cost-efficient-rag",
+  "version": "1.0.0",
+  "description": "Cost-Efficient RAG Application with honest evaluation of retrieval quality, answer quality, latency, and cost",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --prefix apps/api run dev",
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev": "npm run dev:api",
+    "start": "npm --prefix apps/api start",
+    "ingest": "node scripts/ingest.js",
+    "evaluate": "node scripts/evaluate.js",
+    "benchmark": "node scripts/benchmark.js",
+    "cost-analysis": "node scripts/cost-analysis.js",
+    "verify:idempotency": "node scripts/verify-idempotency.js",
+    "evidence:query": "node scripts/evidence-query.js",
+    "generate-report": "node scripts/generate-report.js",
+    "test": "npm --prefix apps/api test",
+    "test:assignment": "npm --prefix apps/api run test:assignment"
+  },
+  "keywords": [
+    "rag",
+    "llm",
+    "vector-database",
+    "chromadb",
+    "mongodb",
+    "gemini",
+    "evaluation"
+  ],
+  "author": "Candidate",
+  "license": "MIT"
+}
