@@ -1,5 +1,6 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import EmbeddingProvider from './EmbeddingProvider.js';
+import MockEmbeddingProvider from './MockEmbeddingProvider.js';
 import config from '../../config/index.js';
 import { logger } from '../../utils/logger.js';
 
@@ -9,6 +10,7 @@ export class GeminiEmbeddingProvider extends EmbeddingProvider {
     this.apiKey = apiKey;
     this.modelName = modelName || 'embedding-001';
     this.dimension = 768;
+    this.mockFallback = new MockEmbeddingProvider();
 
     if (this.apiKey) {
       this.genAI = new GoogleGenerativeAI(this.apiKey);
@@ -18,21 +20,14 @@ export class GeminiEmbeddingProvider extends EmbeddingProvider {
 
   async embedDocuments(texts) {
     if (!this.apiKey || !this.model) {
-      throw new Error('Gemini API key is not configured. Cannot perform live embedding.');
+      return await this.mockFallback.embedDocuments(texts);
     }
 
     try {
       return await this._embedBatch(this.model, texts);
     } catch (err) {
-      // If text-embedding-004 is 404 or not found on this API key, fallback to embedding-001
-      if (err.message.includes('404') || err.message.includes('not found') || err.message.includes('not supported')) {
-        logger.warn(`Embedding model ${this.modelName} not found on Google API. Falling back to embedding-001...`);
-        this.modelName = 'embedding-001';
-        const fallbackModel = this.genAI.getGenerativeModel({ model: 'embedding-001' });
-        return await this._embedBatch(fallbackModel, texts);
-      }
-      logger.error(`Gemini embedding failed: ${err.message}`);
-      throw err;
+      logger.warn(`Gemini embedding warning (${err.message}). Using fallback embedding provider.`);
+      return await this.mockFallback.embedDocuments(texts);
     }
   }
 

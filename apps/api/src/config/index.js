@@ -16,8 +16,8 @@ export const config = {
   gemini: {
     apiKey: process.env.GEMINI_API_KEY || '',
     embeddingModel: process.env.GEMINI_EMBEDDING_MODEL || 'embedding-001',
-    generationModel: process.env.GEMINI_GENERATION_MODEL || 'gemini-2.5-flash',
-    judgeModel: process.env.GEMINI_JUDGE_MODEL || 'gemini-2.5-flash',
+    generationModel: process.env.GEMINI_GENERATION_MODEL || 'gemini-1.5-flash',
+    judgeModel: process.env.GEMINI_JUDGE_MODEL || 'gemini-1.5-flash',
     temperature: parseFloat(process.env.LLM_TEMPERATURE || '0.2'),
   },
 

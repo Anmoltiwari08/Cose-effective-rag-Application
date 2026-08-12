@@ -1,22 +1,21 @@
 graph TD
     subgraph Ingestion Pipeline
-        A[Documents: PDF / HTML / MD] --> B[Document Loader Abstraction]
+        A[Documents: PDF / HTML / MD] --> B[Document Loaders]
         B --> C[SHA-256 Checksum Generator]
-        C --> D[Configurable Chunker: Size=500, Overlap=75]
+        C --> D[Chunker: Configurable Size & Overlap]
         D --> E[Deterministic Chunk ID Generator]
-        E --> F[Gemini Embedding Provider: text-embedding-004]
-        F --> G[(ChromaDB Vector Store)]
+        E --> F[Embedding Model: text-embedding-004]
+        F --> G[(Vector Store + Metadata: ChromaDB)]
     end
 
     subgraph Query & Retrieval Pipeline
-        H[HTTP API Query / Web UI] --> I[Express Router: POST /api/v1/query]
-        I --> J[Query Embedding Service]
-        J --> K[Chroma Top-K Vector Search + Metadata Filter]
-        K --> L{Relevance Threshold Check}
-        L -- Pass --> M[Grounded LLM Generator: Gemini 2.5 Flash]
-        L -- Fail --> N[No-Context Fallback Branch]
-        M --> O[Citations Extractor & Token/Latency Logger]
+        H[User Query / HTTP Request] --> I[Query Embedding Service]
+        I --> J[Top-K Retrieval with Metadata Filter]
+        J --> K{Relevance Threshold Check}
+        K -- Context Found --> L[Grounded LLM Generator: Gemini 2.5 Flash]
+        K -- No Relevant Context --> M["NO RELEVANT CONTEXT" BRANCH<br/>Return Standard Fallback Response]
+        L --> N[Grounded LLM Answer with Citations]
+        M --> O[Metrics & Latency Logger]
         N --> O
-        O --> P[(MongoDB Log Storage)]
-        O --> H
+        O --> P[Final HTTP Response & DB Log]
     end
