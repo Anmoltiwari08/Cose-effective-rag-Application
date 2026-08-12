@@ -11,6 +11,8 @@
   "scripts": {
     "dev:api": "npm --prefix apps/api run dev",
     "dev:web": "npm --prefix apps/web run dev",
+    "api": "npm --prefix apps/api run dev",
+    "web": "npm --prefix apps/web run dev",
     "dev": "npm run dev:api",
     "start": "npm --prefix apps/api start",
     "ingest": "node scripts/ingest.js",
